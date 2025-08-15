@@ -1,1 +1,3 @@
 this is my dn cng
+I am learning git.
+
